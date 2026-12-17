@@ -19,8 +19,6 @@
 | 项目 | 说明 |
 | --- | --- |
 | [frontend-deployer](https://github.com/bluexiaowei/frontend-deployer) | 轻量级前端部署工具：Node.js 控制 Docker，实现压缩包自动解压、目录归一化与 Nginx 容器化发布 |
-| [proofSeal](https://github.com/bluexiaowei/proofSeal) | 面向劳动仲裁等场景的本地证据录屏工具（Rust） |
-| [TierFlow](https://github.com/bluexiaowei/TierFlow) | 基于 EasyTier 的策略路由透明代理客户端（Rust） |
 | [BarQR-Craft](https://github.com/bluexiaowei/BarQR-Craft) | 纯浏览器端二维码 / 条码生成器，无需后端 |
 | [dev-invoice](https://github.com/bluexiaowei/dev-invoice) | 纯前端发票工具：实时预览 + 浏览器打印导出 PDF，数据不出浏览器 |
 | [umi-plugin-replace-cdn](https://github.com/bluexiaowei/umi-plugin-replace-cdn) | UmiJS 插件：第三方 script 的 CDN 替换 |
